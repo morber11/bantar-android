@@ -10,7 +10,6 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
@@ -36,11 +35,9 @@ fun AppWebView(
                 settings.apply {
                     javaScriptEnabled = true
                     domStorageEnabled = true
-                    loadsImagesAutomatically = true
                     useWideViewPort = true
                     loadWithOverviewMode = true
                     setSupportZoom(false)
-                    cacheMode = android.webkit.WebSettings.LOAD_DEFAULT
                     allowFileAccess = false
                     allowContentAccess = false
                     mediaPlaybackRequiresUserGesture = false

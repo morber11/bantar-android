@@ -34,7 +34,7 @@ class MainActivity : ComponentActivity() {
             BantarandroidTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { padding ->
                     AppWebView(
-                        url = Constants.BASE_URL,
+                        url = BuildConfig.BASE_URL,
                         modifier = Modifier
                             .fillMaxSize()
                             .padding(padding),
